@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and logs
+*.sqlite
+*.db
+*.log
+
+# Dependencies / OS / editors
+/vendor/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
